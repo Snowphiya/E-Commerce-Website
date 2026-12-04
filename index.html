@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iyan Jewels</title>
+    <link rel="icon" type="image/png" href="images/favicon.png.png">
+    <link rel="stylesheet"
+    href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css"> 
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="welcome-screen">
+    <div class="welcome-content">
+        <video class="welcome-video" autoplay muted playsinline>
+            <source src="images/welcome1.mp4" type="video/mp4">
+        </video>
+
+        <h1>IYAN JEWELS</h1>
+
+        <p>Welcome to our jewellery collection</p>
+
+    </div>
+</div>
+<header class="site-header" id="top">
+    <div class="box1">
+        <div class="running-text">
+            <div class="running-content">
+                • ALL INDIA FREE SHIPPING ABOVE Rs.499/- •
+                ALL INDIA FREE SHIPPING ABOVE Rs.499/- •
+                ALL INDIA FREE SHIPPING ABOVE Rs.499/- •
+            </div>
+        </div>
+    </div>
+
+    <div class="box">
+        <a class="logo" href="#top" aria-label="Iyan Jewels home">
+            <h1>Iyan Jewels</h1>
+        </a>
+
+        <nav class="nav" id="mainNav" aria-label="Main navigation">
+            <a href="#jewellery">New Arrival</a>
+            <a href="#categories">Category</a>
+            <a href="#new-arrivals">Premium</a>
+            <a href="#best-sellers">Best Sellers</a>
+            <a href="#reviews">Review</a>
+            <a href="#offers">Contact</a>
+        </nav>
+
+        <div class="icons">
+            <button type="button" class="nav-icon nav-action" id="searchTrigger" aria-label="Search products">
+                <i class="fi fi-rr-search" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="nav-icon nav-action" id="wishlistTrigger" aria-label="Open wishlist">
+                <i class="fi fi-rr-heart" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="cart-button" id="openCart" aria-label="Open cart">
+                <i class="fi fi-rr-shopping-cart" aria-hidden="true"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <button type="button" class="nav-icon nav-action" id="profileTrigger" aria-label="Open profile">
+                <i class="fi fi-rr-user" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <button type="button" class="menu-btn" id="menuBtn"
+                aria-label="Open navigation menu" aria-controls="mainNav"
+                aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button class="close-cart" id="closeCart">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+    </div>
+
+    <div class="empty-cart" id="emptyCart">
+        <p>Your cart is empty</p>
+        <button onclick="closeCartDrawer()">Continue Shopping</button>
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+
+        <div class="cart-subtotal">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">₹0</strong>
+        </div>
+
+        <p class="shipping-message" id="shippingMessage">
+            Free shipping available
+        </p>
+
+        <button class="checkout-btn" onclick="checkoutCart()">
+            Proceed to Checkout
+        </button>
+
+    </div>
+
+</div>
+
+<div class="product1">
+    <video class="hero-video" autoplay muted loop  playsinline>
+        <source src="images/hero-1.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="overlay">
+    <div class="hero-content">
+        <h1>PREMIUM AND AFFORDABLE JEWELLERY COLLECTIONS</h1>
+        <p>PREMIUM AND BUDGET FRIENDLY JEWELS AND ACCESSORIES COLLECTIONS.
+        </p>
+    <button class="herobutton">
+         EXPLORE TOP SELLER
+     </button>
+    </div>
+</div>
+</div>
+
+
+<section class="products-section" id="jewellery">
+<div class="section-header">
+    <h2>New Arrival</h2>
+    <a href="#" class="view-more">View More</a>
+</div>
+    <div class="products-grid">
+
+        <div class="card">
+            <img src="images/Necklace.jpg" alt="Necklace">
+            <h2>Royal Diamond Necklace</h2>
+            <p>Handcrafted jewellery</p>
+            <div class="price">
+                ₹1,299 <span>₹1,999</span>
+            </div>
+
+<div class="product-description" style="display: none;">
+    <p>Discover elegant jewellery from Iyan Jewels.</p>
+
+    <p><strong>Material:</strong> Imitation jewellery</p>
+    <p><strong>Finish:</strong> Gold-tone</p>
+    <p><strong>Care:</strong> Keep away from water and perfume.</p>
+</div>
+            <div class="buttons">
+            <button class="cart-btn"
+            onclick="addToCart('Royal Diamond Necklace',1299,'images/necklace1.jpeg')">
+            Add to Cart
+            </button>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <img src="images/DiaEaring (2).jpg" alt="Earrings">
+            <h2>Diamond Earrings</h2>
+            <p>Elegant premium earrings</p>
+
+            <div class="price">
+                ₹899 <span>₹1,299</span>
+            </div>
+
+<div class="product-description" style="display: none;">
+    <p>Discover elegant jewellery from Iyan Jewels.</p>
+
+    <p><strong>Material:</strong> Imitation jewellery</p>
+    <p><strong>Finish:</strong> Gold-tone</p>
+    <p><strong>Care:</strong> Keep away from water and perfume.</p>
+</div>
+            <div class="buttons">
+                <button class="cart-btn"
+            onclick="addToCart('Elegant premium earrings',899,'images/DiaEaring (2).jpg')">
+            Add to Cart
+            </button>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/Ring.jpg" alt="Ring">
+            <h2>Luxury Ring</h2>
+            <p>Beautiful everyday jewellery</p>
+            <div class="price">
+                ₹699 <span>₹999</span>
+            </div>
+
+<div class="product-description" style="display: none;">
+    <p>Discover elegant jewellery from Iyan Jewels.</p>
+
+    <p><strong>Material:</strong> Imitation jewellery</p>
+    <p><strong>Finish:</strong> Gold-tone</p>
+    <p><strong>Care:</strong> Keep away from water and perfume.</p>
+</div>
+             <div class="buttons">
+                <button class="cart-btn"
+            onclick="addToCart('Luxury Ring',699,'images/Ring.jpg')">
+            Add to Cart
+            </button>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="categories" id="categories">
+    <h2>Shop by Category</h2>
+    <p>Find your perfect jewellery collection</p>
+    <div class="category-container">
+
+        <div class="category-card">
+            <img src="images/Jewel.jpeg" alt="Necklace">
+            <h3>Necklaces</h3>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="category-card">
+            <img src="images/earing.jpeg" alt="Earrings">
+            <h3>Earrings</h3>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="category-card">
+            <img src="images/Ring2.jpg" alt="Rings">
+            <h3>Rings</h3>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="category-card">
+            <img src="images/bracelet.png" alt="Bracelets">
+            <h3>Bracelets</h3>
+            <button>Shop Now</button>
+        </div>  
+    </div>
+</section>
+
+
+<section class="new-arrivals" id="new-arrivals">
+    <h2>Premium Collection</h2>
+    <p>Discover our latest premium jewellery collection.</p>
+    <div class="arrival-container">
+        <div class="arrival-card">
+            <span class="badge">NEW</span>
+            <img src="images/Emerald.jpg" alt="Necklace">
+            <h3>Emerald Necklace</h3>
+            <div class="stars">
+                ★★★★★ (120)
+            </div>
+            <p class="price">
+                ₹1,299
+                <span>₹1,999</span>
+            </p>
+            
+<div class="product-details">
+
+    <h2>Product Description</h2>
+    <p class="product-description">
+        Add elegance to your collection with this beautiful
+        jewellery piece from Iyan Jewels. Perfect for festive
+        occasions, parties and everyday styling.
+    </p>
+
+    <h3>Product Details</h3>
+
+    <div class="detail-row">
+        <span>Product Type</span>
+        <span>Imitation Jewellery</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Finish</span>
+        <span>Gold-tone</span>
+    </div>
+
+    <div class="detail-row">
+        <span>What's Included</span>
+        <span>As mentioned in the product listing</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Care Instructions</span>
+        <span>Avoid water, perfume and chemicals</span>
+    </div>
+</div>
+            <button>Add to Cart</button>
+        </div>
+
+
+        <div class="arrival-card">
+            <span class="badge">NEW</span>
+            <img src="images/Bracele.jpg" alt="Bracelet">
+            <h3>Bracelet</h3>
+            <div class="stars">
+                ★★★★★ (220)
+            </div>
+            <p class="price">
+                ₹899
+                <span>₹1,299</span>
+            </p>
+            
+<div class="product-details">
+
+    <h2>Product Description</h2>
+    <p class="product-description">
+        Add elegance to your collection with this beautiful
+        jewellery piece from Iyan Jewels. Perfect for festive
+        occasions, parties and everyday styling.
+    </p>
+
+    <h3>Product Details</h3>
+
+    <div class="detail-row">
+        <span>Product Type</span>
+        <span>Imitation Jewellery</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Finish</span>
+        <span>Gold-tone</span>
+    </div>
+
+    <div class="detail-row">
+        <span>What's Included</span>
+        <span>As mentioned in the product listing</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Care Instructions</span>
+        <span>Avoid water, perfume and chemicals</span>
+    </div>
+
+</div>
+
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="arrival-card">
+            <span class="badge">NEW</span>
+            <img src="images/Tempearing.jpg" alt="Ring">
+            <h3>Temple Earing</h3>
+            <div class="stars">
+                ★★★★★ (145)
+            </div>
+            <p class="price">
+                ₹699
+                <span>₹999</span>
+            </p>
+            
+<div class="product-details">
+
+    <h2>Product Description</h2>
+    <p class="product-description">
+        Add elegance to your collection with this beautiful
+        jewellery piece from Iyan Jewels. Perfect for festive
+        occasions, parties and everyday styling.
+    </p>
+
+    <h3>Product Details</h3>
+
+    <div class="detail-row">
+        <span>Product Type</span>
+        <span>Imitation Jewellery</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Finish</span>
+        <span>Gold-tone</span>
+    </div>
+
+    <div class="detail-row">
+        <span>What's Included</span>
+        <span>As mentioned in the product listing</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Care Instructions</span>
+        <span>Avoid water, perfume and chemicals</span>
+    </div>
+
+</div>
+
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<section class="best-sellers" id="best-sellers">
+    <h2>Best Sellers</h2>
+    <p>Our most loved jewellery pieces by customers.</p>
+    <div class="best-container">
+        <div class="best-card">
+            <span class="best-badge">BEST SELLER</span>
+            <div class="heart">
+                 <i class="fi fi-ss-heart"></i>
+            </div>
+            <img src="images/Royal.jpg" alt="Jewellery">
+
+            <h3>Royal Diamond Necklace</h3>
+
+            <div class="rating">
+                ★★★★★
+                <span>(42 Reviews)</span>
+            </div>
+                 <div class="best-price">
+                ₹1,499
+                <span>₹2,299</span>
+            </div>          
+<div class="product-details">
+
+    <h2>Product Description</h2>
+    <p class="product-description">
+        Add elegance to your collection with this beautiful
+        jewellery piece from Iyan Jewels. Perfect for festive
+        occasions, parties and everyday styling.
+    </p>
+
+    <h3>Product Details</h3>
+
+    <div class="detail-row">
+        <span>Product Type</span>
+        <span>Imitation Jewellery</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Finish</span>
+        <span>Gold-tone</span>
+    </div>
+
+    <div class="detail-row">
+        <span>What's Included</span>
+        <span>As mentioned in the product listing</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Care Instructions</span>
+        <span>Avoid water, perfume and chemicals</span>
+    </div>
+
+</div>
+            <div class="best-buttons">
+
+                <button class="cart">
+                    Add Cart
+                </button>
+
+                <button class="buy">
+                    Buy Now
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="best-card">
+
+            <span class="best-badge">BEST SELLER</span>
+
+            <div class="heart">
+               <i class="fi fi-ss-heart"></i>
+            </div>
+
+            <img src="images/Diaearing.jpg" alt="Jewellery">
+
+            <h3>Elegant Gold Earrings</h3>
+
+            <div class="rating">
+                ★★★★★
+                <span>(36 Reviews)</span>
+            </div>
+
+            <div class="best-price">
+                ₹799
+                <span>₹1,199</span>
+            </div>
+            
+<div class="product-details">
+
+    <h2>Product Description</h2>
+    <p class="product-description">
+        Add elegance to your collection with this beautiful
+        jewellery piece from Iyan Jewels. Perfect for festive
+        occasions, parties and everyday styling.
+    </p>
+
+    <h3>Product Details</h3>
+
+    <div class="detail-row">
+        <span>Product Type</span>
+        <span>Imitation Jewellery</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Finish</span>
+        <span>Gold-tone</span>
+    </div>
+
+    <div class="detail-row">
+        <span>What's Included</span>
+        <span>As mentioned in the product listing</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Care Instructions</span>
+        <span>Avoid water, perfume and chemicals</span>
+    </div>
+
+</div>
+
+            <div class="best-buttons">
+
+                <button class="cart">
+                    Add Cart
+                </button>
+
+                <button class="buy">
+                    Buy Now
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="best-card">
+
+            <span class="best-badge">BEST SELLER</span>
+
+            <div class="heart">
+                <i class="fi fi-ss-heart"></i>
+            </div>
+
+            <img src="images/sunflower.jpg" alt="Jewellery">
+
+            <h3>Sunflower chain</h3>
+
+            <div class="rating">
+                ★★★★★
+                <span>(28 Reviews)</span>
+            </div>
+
+            <div class="best-price">
+                ₹599
+                <span>₹899</span>
+            </div>
+            
+<div class="product-details">
+
+    <h2>Product Description</h2>
+    <p class="product-description">
+        Add elegance to your collection with this beautiful
+        jewellery piece from Iyan Jewels. Perfect for festive
+        occasions, parties and everyday styling.
+    </p>
+
+    <h3>Product Details</h3>
+
+    <div class="detail-row">
+        <span>Product Type</span>
+        <span>Imitation Jewellery</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Finish</span>
+        <span>Gold-tone</span>
+    </div>
+
+    <div class="detail-row">
+        <span>What's Included</span>
+        <span>As mentioned in the product listing</span>
+    </div>
+
+    <div class="detail-row">
+        <span>Care Instructions</span>
+        <span>Avoid water, perfume and chemicals</span>
+    </div>
+
+</div>
+            <div class="best-buttons">
+
+                <button class="cart">
+                    Add Cart
+                </button>
+
+                <button class="buy">
+                    Buy Now
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="why-us">
+
+    <h2>Why Choose Iyan Jewels?</h2>
+
+    <p class="why-sub">
+        Premium jewellery experience with trust and elegance.
+    </p>
+
+    <div class="why-container">
+
+
+        <div class="why-card">
+
+            <i class="fi fi-rr-gem"></i>
+
+            <h3>Premium Quality</h3>
+
+            <p>
+                Carefully selected designs crafted with elegance and perfection.
+            </p>
+
+        </div>
+
+
+
+        <div class="why-card">
+
+            <i class="fi fi-rr-shield-check"></i>
+
+            <h3>Anti-Tarnish</h3>
+
+            <p>
+                Long-lasting jewellery made to keep its shine for longer.
+            </p>
+
+        </div>
+
+
+        <div class="why-card">
+
+            <i class="fi fi-rr-truck-side"></i>
+
+            <h3>Fast Shipping</h3>
+
+            <p>
+                Safe and reliable delivery across India.
+            </p>
+
+        </div>
+    </div>
+</section>
+
+<section class="reviews" id="reviews">
+    <h2>What Our Customers Say</h2>
+
+    <p class="review-sub">
+        Loved by jewellery lovers across India.
+    </p>
+
+
+    <div class="review-container">
+
+
+        <div class="review-card">
+
+            <div class="customer">
+                <img src="images/images (1).jpg" alt="Customer">
+
+                <div>
+                    <h3>Priya</h3>
+                    <span>Chennai</span>
+                </div>
+
+            </div>
+
+            <div class="review-stars">
+                ★★★★★ (Excellent)
+            </div>
+
+            <p>
+                "Beautiful necklace with amazing quality.
+                Looks premium and elegant. Loved it!"
+            </p>
+        </div>
+        <div class="review-card">
+
+            <div class="customer">
+
+                <img src="images/images (2).jpeg" alt="Customer">
+
+                <div>
+                    <h3>Divya</h3>
+                    <span>Coimbatore</span>
+                </div>
+
+            </div>
+            <div class="review-stars">
+                ★★★★★ (Excellent)
+            </div>
+
+            <p>
+                "The earrings are gorgeous. Packaging was
+                beautiful and delivery was fast."
+            </p>
+
+
+        </div>
+        <div class="review-card">
+
+            <div class="customer">
+
+                <img src="images/images.jpeg" alt="Customer">
+
+                <div>
+                    <h3>Sneha</h3>
+                    <span>Madurai</span>
+                </div>
+
+            </div>
+            <div class="review-stars">
+                ★★★★★ (Excellent)
+            </div>
+
+            <p>
+                "Affordable luxury jewellery.
+                Definitely buying again!"
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="faq-section" id="faq">
+    <div class="faq-container">
+
+        <h2>Frequently Asked Questions</h2>
+        <p class="faq-subtitle">
+            Everything you need to know before you order.
+        </p>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Are your jewellery pieces anti-tarnish?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Selected pieces are anti-tarnish.
+                Please check the individual product description
+                for details and care instructions.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Do you offer free shipping?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Free shipping is available on orders above
+                ₹499, according to our current shipping offer.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                How can I place an order?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Choose your favourite jewellery and contact
+                us through WhatsApp or Instagram to order.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                How do I care for my jewellery?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Keep jewellery away from water, perfumes
+                and harsh chemicals. Store it in a dry place.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Do you deliver across India?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>We offer all-India shipping. Contact us to
+                confirm delivery availability for your location.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="instagram">
+
+    <h2>Follow Us On Instagram</h2>
+
+    <p>
+        Explore our latest jewellery styles and collections.
+    </p>
+
+
+    <div class="insta-container">
+
+        <div class="insta-card">
+            <img src="images/insta1.jpg" alt="Jewellery">
+        </div>
+
+        <div class="insta-card">
+            <img src="images/insta2.jpg" alt="Jewellery">
+        </div>
+
+        <div class="insta-card">
+            <img src="images/insta3.jpg" alt="Jewellery">
+        </div>
+
+        <div class="insta-card">
+            <img src="images/insta4.jpg" alt="Jewellery">
+        </div>
+
+        <div class="insta-card">
+            <img src="images/insta5.jpg" alt="Jewellery">
+        </div>
+
+        <div class="insta-card">
+            <img src="images/insta6.jpeg" alt="Jewellery">
+        </div>
+
+    </div>
+
+
+    <button class="instagram-btn">
+        Follow @iyan_jewels
+    </button>
+
+
+</section>
+<section class="newsletter" id="offers">
+
+    <div class="newsletter-box">
+
+        <h2>Get 10% OFF Your First Order ✨</h2>
+
+        <p>
+            Subscribe to receive exclusive jewellery updates,
+            new arrivals and special offers.
+        </p>
+
+
+        <div class="subscribe">
+
+            <input 
+            type="email" 
+            placeholder="Enter your email address">
+
+            <button type="button" id="subscribeButton">
+                Subscribe
+            </button>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+<div class="action-modal" id="searchModal">
+    <div class="action-panel">
+        <button class="action-close" data-close="searchModal">&times;</button>
+        <h2>Search Iyan Jewels</h2>
+        <input class="action-input" id="siteSearch" type="search"
+               placeholder="Search necklace, earrings, ring...">
+        <div class="search-results" id="searchResults"></div>
+    </div>
+</div>
+
+<div class="action-modal" id="wishlistModal">
+    <div class="action-panel">
+        <button class="action-close" data-close="wishlistModal">&times;</button>
+        <h2>My Wishlist</h2>
+        <div class="wishlist-list" id="wishlistList"></div>
+    </div>
+</div>
+
+<div class="action-modal" id="profileModal">
+    <div class="action-panel">
+        <button class="action-close" data-close="profileModal">&times;</button>
+        <h2>Login to Iyan Jewels</h2>
+        <p id="profileStatus">Login to save your wishlist and subscribe.</p>
+        <input class="action-input" id="loginEmail" type="email"
+               placeholder="Email address">
+        <input class="action-input" id="loginPassword" type="password"
+               placeholder="Password">
+        <button class="action-primary" id="loginButton">Login</button>
+        <button class="action-primary" id="logoutButton"
+                style="display:none;background:#777;">Logout</button>
+    </div>
+</div>
+
+<div class="site-toast" id="siteToast"></div>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+
+        <div class="footer-column brand">
+
+            <h2>Iyan Jewels</h2>
+
+            <p>
+                Premium imitation jewellery designed
+                to bring elegance and confidence
+                to every occasion.
+            </p>
+
+
+            <div class="social-icons">
+
+                <i class="fi fi-brands-instagram"></i>
+                <i class="fi fi-brands-facebook"></i>
+                <i class="fi fi-brands-whatsapp"></i>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Customer Care</h3>
+
+            <a href="shippingpolicy.html">Shipping Policy</a>
+            <a href="">FAQ</a>
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h3>Contact</h3>
+
+            <p>
+                📍 Thoothukudi, Tamil Nadu,India
+            </p>
+
+            <p>
+                📞 +91 98765 43210
+            </p>
+
+            <p>
+                ✉️iyanjewels01@gmail.com
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 Iyan Jewels. All Rights Reserved.
+
+    </div>
+
+
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
